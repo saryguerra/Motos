@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="12dp"
+    android:layout_marginRight="12dp"
+    android:layout_marginTop="7dp"
+    android:layout_marginBottom="7dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <ImageView
+            android:id="@+id/img_moto"
+            android:layout_width="92dp"
+            android:layout_height="92dp"
+            android:layout_gravity="center_vertical"
+            android:contentDescription="Motocicleta"
+            android:scaleType="centerInside"
+            android:src="@drawable/moto" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txt_marca"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Yamaha"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txt_modelo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Modelo"
+                android:textColor="#263238"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txt_anio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Año:"
+                android:textColor="#546E7A"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txt_tipo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tipo:"
+                android:textColor="#546E7A"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txt_motor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Motor:"
+                android:textColor="#546E7A"
+                android:textSize="12sp"
+                android:maxLines="2" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
